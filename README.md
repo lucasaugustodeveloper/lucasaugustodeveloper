@@ -31,12 +31,9 @@ Desenvolvedor fullstack com foco em engenharia de software. Gosto de transformar
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lucasaugustodeveloper/site-joias">
-        <b>Site Joias · Vitrine de marca</b>
-      </a>
-      <br>
-      <sub>Página de apresentação para uma marca de joias, com conteúdo em destaque e navegação por categorias.</sub><br><br>
-      <code>Next.js</code> <code>React</code> <code>TypeScript</code>
+      <a href="https://github.com/lucasaugustodeveloper/portfolio"><b>Portfolio · Meu trabalho e trajetória</b></a><br>
+      <sub>Site pessoal para apresentar minha experiência, habilidades, projetos e formas de contato.</sub><br><br>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lucasaugustodeveloper/api-todo-slim"><b>API TODO Slim · Gerenciamento de tarefas</b></a><br>
@@ -51,9 +48,9 @@ Desenvolvedor fullstack com foco em engenharia de software. Gosto de transformar
       <code>C#</code> <code>ASP.NET Core</code> <code>Entity Framework Core</code> <code>SQL Server</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lucasaugustodeveloper/home-server"><b>Home Server · Serviços auto-hospedados</b></a><br>
-      <sub>Ambiente pessoal de self-hosting com serviços organizados em stacks que podem ser operadas de forma independente.</sub><br><br>
-      <code>Docker</code> <code>Docker Compose</code> <code>Linux</code>
+      <a href="https://github.com/lucasaugustodeveloper/api-finance-fastify"><b>API Finance · API de finanças</b></a><br>
+      <sub>API para uma aplicação financeira pessoal, desenvolvida com Fastify e Prisma.</sub><br><br>
+      <code>Node.js</code> <code>TypeScript</code> <code>Fastify</code> <code>Prisma</code>
     </td>
   </tr>
 </table>
