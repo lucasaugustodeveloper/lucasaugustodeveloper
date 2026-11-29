@@ -48,7 +48,7 @@ Desenvolvedor fullstack com foco em engenharia de software. Gosto de transformar
       <code>C#</code> <code>ASP.NET Core</code> <code>Entity Framework Core</code> <code>SQL Server</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lucasaugustodeveloper/api-finance-fastify"><b>API Finance · API de finanças</b></a><br>
+      <a href="https://github.com/lucasaugustodeveloper/api-finance-fastify"><b>API Finance · API de finanças</b> em desenvolvimento</a><br>
       <sub>API para uma aplicação financeira pessoal, desenvolvida com Fastify e Prisma.</sub><br><br>
       <code>Node.js</code> <code>TypeScript</code> <code>Fastify</code> <code>Prisma</code>
     </td>
